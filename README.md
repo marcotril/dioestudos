@@ -1,5 +1,5 @@
 # ♿ NotebookLM: Guia de Acessibilidade, Leis e Normas Padrões
-**Link da Ferramenta:**https://notebook.google.com/notebook/29c0a895-b08b-46e2-aafc-0a4e1acdad3d
+**Link da Ferramenta:** https://notebook.google.com/notebook/29c0a895-b08b-46e2-aafc-0a4e1acdad3d
 ## 🎯 Contexto e Objetivos
 
 ### Contexto
